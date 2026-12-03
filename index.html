@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieHub — Discover Cinema</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-[#090d14] text-[#e9edf5] font-sans selection:bg-blue-500 selection:text-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-[#090d14]/95 backdrop-blur-xl border-b border-white/[0.07]">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-10 h-[76px] flex justify-between items-center">
+
+      <a href="#home" class="flex items-center gap-3">
+        <span class="w-9 h-9 flex items-center justify-center bg-blue-500 text-white font-black rounded-lg">M</span>
+        <span class="text-xl font-bold tracking-tight">moviehub<span class="text-blue-400">.</span></span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-9 text-sm text-gray-400">
+        <a href="#home" class="hover:text-white transition">Home</a>
+        <a href="#search" class="hover:text-white transition">Discover</a>
+        <a href="#about" class="hover:text-white transition">About</a>
+      </div>
+
+      <a href="#search" class="text-sm font-semibold px-5 py-2.5 rounded-lg bg-[#172b49] text-blue-300 border border-blue-400/20 hover:bg-blue-600 hover:text-white transition">
+        Find a movie <span class="ml-2">↗</span>
+      </a>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- Hero -->
+    <section id="home" class="relative overflow-hidden border-b border-white/[0.07]">
+
+      <div class="absolute top-0 right-0 w-[55%] h-full pointer-events-none opacity-30"
+        style="background: radial-gradient(ellipse at 80% 40%, #173b70 0%, transparent 65%);">
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-10 py-28 md:py-36">
+
+        <div class="max-w-4xl">
+
+          <div class="flex items-center gap-3 mb-8">
+            <span class="w-8 h-px bg-blue-400"></span>
+            <p class="text-blue-400 text-xs font-bold tracking-[3px] uppercase">
+              The world of cinema, explored
+            </p>
+          </div>
+
+          <h1 class="text-6xl sm:text-7xl md:text-8xl lg:text-[104px] font-black tracking-[-0.065em] leading-[0.95]">
+            Find your<br>
+            next <span class="text-[#547fbd]">story.</span>
+          </h1>
+
+          <div class="mt-9 max-w-xl flex flex-col sm:flex-row sm:items-end justify-between gap-7">
+
+            <p class="text-gray-400 leading-7 max-w-sm">
+              A world of films, stories and unforgettable performances.
+              Discover the movie you've been looking for.
+            </p>
+
+            <a href="#search"
+              class="shrink-0 inline-flex items-center gap-4 text-sm font-semibold text-white border-b border-blue-400 pb-3 hover:text-blue-300 transition">
+              Start exploring
+              <span class="text-blue-400 text-lg">↘</span>
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="mt-24 flex items-center justify-between border-t border-white/10 pt-6">
+          <p class="text-[10px] tracking-[3px] text-gray-500 uppercase">A destination for movie lovers</p>
+          <p class="text-[10px] tracking-[3px] text-gray-500 uppercase">01 — Discover</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Search -->
+    <section id="search" class="max-w-7xl mx-auto px-6 lg:px-10 py-24">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+
+        <div>
+          <p class="text-blue-400 text-xs font-bold tracking-[3px] uppercase mb-4">
+            Your next watch starts here
+          </p>
+
+          <h2 class="text-4xl md:text-5xl font-bold tracking-tight">
+            Explore films<span class="text-blue-400">.</span>
+          </h2>
+
+          <p class="text-gray-500 mt-4 max-w-md leading-7">
+            Search by movie title and explore its cast, ratings and story.
+          </p>
+        </div>
+
+        <p class="text-xs text-gray-600 tracking-widest uppercase">
+          MOVIE DATABASE / 01
+        </p>
+
+      </div>
+
+
+      <!-- Search form -->
+      <form id="search-movie"
+        class="mt-12 flex flex-col sm:flex-row gap-3 max-w-3xl">
+
+        <div class="flex-1 flex items-center gap-4 bg-[#111925] border border-white/10 rounded-lg px-5 focus-within:border-blue-400/70 transition">
+
+          <span class="text-blue-400 text-xl">⌕</span>
+
+          <input
+            id="movie-input"
+            type="text"
+            placeholder="Enter a movie title..."
+            class="w-full py-4 bg-transparent outline-none text-white placeholder:text-gray-600"
+          >
+
+        </div>
+
+        <button type="submit"
+          class="px-8 py-4 bg-blue-600 hover:bg-blue-500 rounded-lg font-semibold text-white transition">
+          Search <span class="ml-2">↗</span>
+        </button>
+
+      </form>
+
+
+      <!-- Results -->
+      <div class="flex items-center justify-between mt-20 mb-7 border-b border-white/10 pb-5">
+
+        <h3 class="font-semibold text-lg">Search results</h3>
+
+        <span class="text-xs text-gray-500 tracking-wider uppercase">
+          Your discoveries
+        </span>
+
+      </div>
+
+      <div id="movie-hub"
+        class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-x-5 gap-y-10">
+
+      </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about" class="border-t border-white/[0.07] bg-[#0c121c]">
+
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-24 grid md:grid-cols-2 gap-12">
+
+        <div>
+          <p class="text-blue-400 text-xs tracking-[3px] uppercase font-bold mb-5">
+            About the platform
+          </p>
+
+          <h2 class="text-4xl md:text-5xl font-bold tracking-tight leading-tight">
+            More than a search.
+            <span class="text-[#547fbd]">A discovery.</span>
+          </h2>
+        </div>
+
+        <div class="flex flex-col justify-center">
+
+          <p class="text-gray-400 leading-8">
+            MovieHub brings movie discovery into one simple experience.
+            Find films, explore detailed information, check ratings and
+            get to know the stories behind your favourite titles.
+          </p>
+
+          <div class="mt-8 pt-6 border-t border-white/10 flex justify-between items-center">
+            <span class="text-xs text-gray-500 tracking-widest">BUILT FOR CINEMA LOVERS</span>
+            <span class="text-blue-400">MH.01</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer id="contact" class="border-t border-white/[0.07]">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-8 flex flex-col sm:flex-row justify-between gap-5 items-center">
+
+      <a href="#home" class="text-lg font-bold">
+        moviehub<span class="text-blue-400">.</span>
+      </a>
+
+      <p class="text-gray-600 text-xs">
+        © 2026 MovieHub. All rights reserved.
+      </p>
+
+      <a href="#home" class="text-gray-400 text-sm hover:text-blue-400 transition">
+        Back to top ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+
+  <script src="index.js"></script>
+
+</body>
+</html>

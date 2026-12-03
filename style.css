@@ -1,0 +1,36 @@
+/* @import "tailwindcss"; */
+
+
+/* Keep search input dark during browser autofill */
+
+/* input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px #191919 inset !important;
+    -webkit-text-fill-color: #ffffff !important;
+    caret-color: #ffffff;
+} */
+
+
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Dark browser autofill */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #111925 inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff;
+}
+
+/* Selection */
+::selection {
+  background: #2563eb;
+  color: white;
+}
